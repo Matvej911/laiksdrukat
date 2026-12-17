@@ -80,6 +80,13 @@
   </script>
 </head>
 <body class="<%= it.bodyClass || '' %>">
+<div class="holiday-notice" role="status">
+  <div class="container holiday-notice__inner">
+    <span class="holiday-notice__icon" aria-hidden="true">✦</span>
+    <p>Informējam, ka no 23. decembra mums būs brīvdienas.</p>
+    <span class="holiday-notice__icon" aria-hidden="true">✦</span>
+  </div>
+</div>
 <header class="site-header">
   <div class="topbar">
     <div class="container topbar-inner">
